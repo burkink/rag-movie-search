@@ -1,5 +1,7 @@
 # Rag movie search
 
+> **Retired.** This was the first version of my plot search. It now lives in my movie site: **[movie-list-tawny-alpha.vercel.app/search](https://movie-list-tawny-alpha.vercel.app/search)**, with better-known films, monthly updates and tested results. The code is in [movie-list](https://github.com/burkink/movie-list). This repo is kept for reference.
+
 A retrieval-augmented-generation movie search engine. It embeds a corpus of ~34K movie plots, retrieves candidates for a natural-language query via vector search, then uses an LLM to rerank the shortlist and justify each pick with a plot-grounded, one-line explanation.
 
 ## Approach
